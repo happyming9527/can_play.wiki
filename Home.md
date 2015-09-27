@@ -1,4 +1,4 @@
 ### Getting Started
 
 * [[README|https://github.com/happyming9527/can_play#readme]]
-* [[about Resources]]
+* [[limit Resources]]
