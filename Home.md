@@ -13,4 +13,4 @@
 ### More about Abilities
 
 * [[override by dynamic code]]
-* [[group permissions by yourself]
+* [[group permissions by yourself]]
