@@ -2,7 +2,7 @@
 
 * [[README|https://github.com/happyming9527/can_play#readme]]
 * [[why use file but database]]
-* [[limit Resources]]
+* [[limit resources]]
 * [[define permissions]]
 * [[add opts to permissions]]
 * [[filter permissions]]
