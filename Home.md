@@ -1,6 +1,7 @@
 ### Getting Started
 
 * [[README|https://github.com/happyming9527/can_play#readme]]
+* [[why use file but database]]
 * [[limit Resources]]
 * [[define permissions]]
 * [[add opts to permissions]]
@@ -14,3 +15,5 @@
 
 * [[override by dynamic code]]
 * [[group permissions by yourself]]
+* [[some advice about create new role]
+
