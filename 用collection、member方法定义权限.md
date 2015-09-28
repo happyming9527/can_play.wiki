@@ -53,7 +53,12 @@
    
 &emsp;&emsp; 代码块中的user就是current_user。如果判断发现不是管理员，代码块返回了true，则权限验证通过，否则还是会抛出一个无权限访问的报错。也就是说现在权限的判断分成两步，首先在数据库存储的role_resources表层面，查看你这个角色是否被赋予了某个权限。接着还得看看代码块所写的详细限制是否能够通过。
 
-collection方法描述的是用户对类资源的操作权限，例如查看合同列表。而member描述的是用户对单个资源的操作权限，如查看某个合同。在controller中的判断的写法也略有不同。对应collection写的是`authorize!(:list, Contract)`， 对应member写的是`authorize!(:list, @contract)`。
+&emsp;&emsp; collection方法描述的是用户对类资源的操作权限，例如查看合同列表。而member描述的是用户对单个资源的操作权限，如查看某个合同。在controller中的判断的写法也略有不同。对应collection写的是`authorize!(:list, Contract)`， 对应member写的是`authorize!(:list, @contract)`。对单个资源的操作权限的判断，controller中的代码如下：
 
+    def show
+      @contract = Contract.find_by(id: params[:id])
+      authorize! :list, @contract
+    end
 
+&emsp;&emsp; 从此再也不用在controller中写无数前置过滤器，来过滤恶意访问。不用再acion中写无数判断，来判断用户的身份和和权限。一个`authorize`就可以搞定。
     
