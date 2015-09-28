@@ -19,7 +19,7 @@
 #### limit方法
 &emsp;&emsp;can_play的`limit`方法解决了个问题。在resources.rb文件中写入如下代码：
 
-		class Resources
+	class Resources
 		include CanPlay
 		
 		group Contract do |klass|
