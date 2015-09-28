@@ -1,7 +1,7 @@
 ### Getting Started
 
 * [[README|https://github.com/happyming9527/can_play#readme]]
-* [[Why use files instead of a database table]]
+* [[为什么是用文件，而不是数据库]]
 * [[limit resources]]
 * [[define permissions]]
 * [[add opts to permissions]]
