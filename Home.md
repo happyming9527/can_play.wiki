@@ -4,11 +4,10 @@
 * [[如何理解资源]]
 * [[用limit方法限制资源列表]]
 * [[用collection、member方法定义权限]]
+* [[group by resources name]]
+* [[I18n]]
 * [[add opts to resources]]
 * [[filter permissions]]
-* [[group by resources name]]
-* [[group by module_name]]
-* [[names of permissions and resources]]
 * [[override by other files]]
 
 ### More about Abilities
