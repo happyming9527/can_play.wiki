@@ -31,7 +31,7 @@
 					klass.where(purchaser: user.purchaser)
 				elsif user.is_supplier?
 					klass.where(supplier: user.supplier)
-                               end
+                                end
 			end
 		
 		end
