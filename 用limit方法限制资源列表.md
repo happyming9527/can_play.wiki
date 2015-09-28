@@ -16,7 +16,7 @@
 &emsp;&emsp;这样写出来的代码，在controller中显得非常笼长混乱，并且在这个controller中的多个action或者跨controller的@contracts的获取，都不能复用这段代码。
 
 
-#### limit方法能干什么？
+#### limit方法
 &emsp;&emsp;can_play的`limit`方法解决了个问题。在resources.rb文件中写入如下代码：
 
 	# resource.rb
@@ -31,6 +31,7 @@
 					klass.where(purchaser: user.purchaser)
 				elsif user.is_supplier?
 					klass.where(supplier: user.supplier)
+                               end
 			end
 		
 		end
