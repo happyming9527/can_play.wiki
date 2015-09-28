@@ -46,9 +46,7 @@
 &emsp;&emsp;在play_resources对象上自动生成了contracts方法。返回的值则是resource文件中，contracts这个group的limit代码块下返回的内容（和原有的controller中的‘if else
 ’代码块返回的值相同）。
 
-&emsp;&emsp;在resource.rb文件中的`group`方法是什么作用呢？它是一个用于对资源做分组的宏。group方法可以仅接一个类或模型，在其后再接一个代码块，并把刚才传给group的类或模型，传给这个代码块。也就是在此处`klass`形参指向的是Contract类。group就像是一个容器，在它代码块内部的limit方法以及之后将介绍的collection、member方法，指向的资源都是当前这个group的klass。并且在前端给角色赋予权限时，我们需要将权限根据资源分组，否则不同资源下可能会出现很多同名的权限了。所以group必不可少。
-
-&emsp;&emsp;在group的代码块内，limit又起了什么作用呢？limit方法其实是可以带一个参数的，只不过默认是可以不带的，不带时，默人的参数就是`klass.to_s.pluralize`后的值，有命名空间的klass，如'Backend::Contract'，产生的名称会是backend_contracts，而此处的名称是'contracts'。limit方法会在controller和view下的对象,`play_resources`下产生动态的方法，如此处方法名是'contracts'。它返回的对象是传入的limit的代码块，动态调用的值。所谓动态调用，也就是每个前端到来的request，limit后的代码块都会执行一遍。
+&emsp;&emsp;在group的代码块内，limit起了什么作用呢？limit方法其实是可以带一个参数的，只不过默认是可以不带的，不带时，默人的参数就是`klass.to_s.pluralize`后的值，有命名空间的klass，如'Backend::Contract'，产生的名称会是backend_contracts，而此处的名称是'contracts'。limit方法会在controller和view下的对象,`play_resources`下产生动态的方法，如此处方法名是'contracts'。它返回的对象是传入的limit的代码块，动态调用的值。所谓动态调用，也就是每个前端到来的request，limit后的代码块都会执行一遍。
 
 
 &emsp;&emsp;在limit的代码块内，有个user变量，是注入的变量，在此处没有显式的定义。它指向的是当前用户，也就是常说的current_user。
