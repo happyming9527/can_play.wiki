@@ -1,6 +1,7 @@
 ### Getting Started
 
 * [[README|https://github.com/happyming9527/can_play#readme]]
+* [[如何理解资源]]
 * [[为什么是用文件，而不是数据库]]
 * [[用limit方法限制资源列表]]
 * [[define permissions]]
