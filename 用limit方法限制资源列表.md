@@ -50,7 +50,7 @@
 
 
 &emsp;&emsp;在limit的代码块内，有个user变量，是注入的变量，在此处没有显式的定义。它指向的是当前用户，也就是常说的current_user。
-#### 写多个limit，而且还能带参数？
+#### 写多个limit，而且还能带参数
 &emsp;&emsp;在group下并不是说只能有一个limit语句，其实可以有无数个limit语句。
 
 	# resource.rb
